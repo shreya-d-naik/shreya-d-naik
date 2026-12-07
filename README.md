@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Shreya D Naik 👋
 
-<!--
-**shreya-d-naik/shreya-d-naik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **BBA Business Analytics Student**
 
-Here are some ideas to get you started:
+I'm an aspiring **Data Analyst and Business Analyst**, passionate about using data to understand business problems, discover insights and support better decision-making.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Technical Skills
+
+**Programming & Data Analysis**
+- Python
+- Pandas
+- NumPy
+- SQL
+
+**Data Visualisation**
+- Matplotlib
+- Tableau (Currently Learning)
+- Power BI (Currently Learning)
+
+**Spreadsheet & Database Tools**
+- Microsoft Excel
+- MySQL
+
+## 📚 Learning Journey
+- Strengthening my SQL and Python skills
+- Practising data analysis through hands-on projects
+- Developing data visualisation skills
+- Learning Business Analysis concepts
+- Building practical analytical skills
+
+## 🎯 Career Interests
+- Data Analytics
+- Business Analysis
+- Business Intelligence
+- Data Visualisation
+- Business Decision-Making
+
+## 📂 My Portfolio
+
+Explore my projects and learning journey:
+
+[Business Analytics Portfolio](https://github.com/shreya-d-naik/business-analytics-portfolio)
+
+## 🌱 My Goal
+
+To continuously learn, develop practical skills, work on real-world projects and grow as a Data and Business Analytics professional.
+
+---
+
+⭐ *Learning, analysing and growing one project at a time!*
